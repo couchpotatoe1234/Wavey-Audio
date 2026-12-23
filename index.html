@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Visualizer</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="icon" type="image/png" href="icon.png">
+</head>
+<body>
+    <canvas id="snow-canvas"></canvas>
+    <main class="app">
+        <header class="header">
+            <h1>Cool Circle Wavey Thingy</h1>
+            <p class="subtitle">pick a song to play or upload ur own</p>
+        </header>
+        
+        <section class="controls">
+            <div class="presets" aria-label="Preset tracks">
+             <button type="button" class="preset-btn active" data-src="iris-out.mp3">IRIS OUT (Local MP3)</button>
+            <button type="button" class="preset-btn" data-src="./audio/sample-2.mp3"> Track 2</button>
+            </div>
+            <label class="upload-btn" for="file">Choose Audio File<input type="file" id="file" accept="audio/*" /></label>
+        </section>
+
+        <audio id="audio" controls></audio>
+        <canvas id="canvas" width="800" height="500"></canvas>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
